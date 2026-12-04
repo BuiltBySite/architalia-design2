@@ -1,0 +1,289 @@
+# -*- coding: utf-8 -*-
+# ARCHITALIA — Türkçe içerik
+
+T = {
+"lang": "tr", "dir": "ltr", "locale": "tr_TR", "name": "Türkçe",
+
+"nav": {
+  "home": "Ana Sayfa", "about": "Hakkımızda", "services": "Hizmetlerimiz", "projects": "Projelerimiz",
+  "intl": "Uluslararası Çalışmalar", "contact": "İletişim",
+  "cta": "Proje Görüşmesi", "menu": "Menü", "close": "Menüyü kapat", "skip": "İçeriğe geç",
+},
+"common": {
+  "brand": "Architalia Design",
+  "locs": "İstanbul · Riyad · Doha",
+  "whatsapp_tip": "WhatsApp'tan yazın",
+  "whatsapp_label": "Architalia ile WhatsApp üzerinden iletişime geçin",
+  "read_more": "Detaylı bilgi", "scroll": "Kaydırın",
+  "loading": "Architalia Design",
+  "status_done": "Tamamlandı", "status_progress": "Devam ediyor", "status_concept": "Konsept",
+  "coming": "Portfolyo hazırlanıyor",
+},
+
+"meta": {
+  "home": ("Lüks İç Mimarlık İstanbul · Riyad · Doha | Architalia",
+           "İstanbul merkezli lüks iç mimarlık ve konsept tasarım stüdyosu. Suudi Arabistan ve Katar'da villa, rezidans, otel ve ticari mekân projeleri."),
+  "about": ("Hakkımızda | İstanbul Lüks İç Mimarlık Stüdyosu – Architalia",
+           "Architalia; Suudi Arabistan ve Katar odaklı lüks konut, otel ve ticari mekân projelerinde çalışan İstanbul merkezli bir iç mimarlık stüdyosudur."),
+  "services": ("İç Mimari, Konsept Tasarım ve 3D Görselleştirme | Architalia",
+           "İç mimari, konsept tasarım, mimari 3D görselleştirme, özel mobilya, malzeme seçimi ve tasarım koordinasyonu; lüks villa, otel ve ticari mekânlar için."),
+  "projects": ("Projelerimiz: Lüks Villa ve Otel İç Mimarisi | Architalia",
+           "Lüks villa, özel konut, otel, restoran, ofis ve wellness projeleri. Tamamlanan, devam eden ve konsept çalışmalar ayrı ayrı gösterilir."),
+  "intl": ("Riyad, Cidde ve Doha'da Lüks İç Mimarlık | Architalia",
+           "Suudi Arabistan ve Katar'da lüks iç mimarlık: Riyad, Diriyah, Cidde ve Doha'da villa, rezidans, otel ve ticari mekân projeleri."),
+  "contact": ("İletişim ve Proje Talebi | Architalia Design",
+           "Projenizi Architalia ile konuşun: Suudi Arabistan, Katar ve Türkiye için lüks iç mimarlık, konsept tasarım ve 3D görselleştirme."),
+  "thanks": ("Teşekkürler | Architalia Design", "Mesajınız Architalia Design'a ulaştı."),
+  "404": ("Sayfa Bulunamadı | Architalia Design", "Aradığınız sayfa bulunamadı."),
+},
+
+"hero": {
+  "title": "Luxury Interior Architecture <em>&amp; Concept Design</em>",
+  "sub": "Özenli tasarım, güçlü mimari kimlik ve detaylara gösterilen olağanüstü özenle kendine özgü mekânlar yaratıyoruz.",
+  "btn1": "Projelerimizi Keşfedin", "btn2": "Projenizi Konuşalım",
+  "rail": "Atmosfer",
+  "caps": [
+    ("Kimlik", "Her mekân, kendine ait net bir karakterle başlar."),
+    ("İşlevsellik", "Günlük yaşamı zahmetsiz kılan planlama."),
+    ("Malzeme", "Doğal taş, ahşap ve ışık; bilinçle seçilir."),
+    ("Atmosfer", "Bir mekânın ardında bıraktığı sessiz his."),
+  ],
+},
+
+"intro": {
+  "eyebrow": "Stüdyo",
+  "title": "Dünyanın en seçkin mekânları için <em>tasarlayan bir İstanbul stüdyosu.</em>",
+  "text": "Architalia, İstanbul merkezli bir iç mimarlık ve konsept tasarım stüdyosudur. Lüks konutları, otelleri ve ticari mekânları net bir kimlikle tasarlıyor; Suudi Arabistan, Katar ve ötesindeki müşterilerimiz için hayata geçiriyoruz.",
+  "focus": [
+    "İç mimari ve konsept tasarım", "Lüks yaşam alanları", "Otel ve konaklama projeleri",
+    "Ticari mekân tasarımları", "Özgün tasarım anlayışı", "Uluslararası profesyonel iş birlikleri",
+    "Türkiye ve Avrupa malzeme tedarik ağı", "Suudi Arabistan ve Katar odaklı çalışmalar",
+  ],
+  "link": "Stüdyoyu tanıyın",
+},
+
+"selected": {
+  "eyebrow": "Seçilmiş Projeler",
+  "title": "İç mimarinin <em>altı dünyası.</em>",
+  "text": "Portfolyomuz proje türüne göre düzenlenir; tamamlanan, devam eden ve konsept çalışmalar her zaman ayrı gösterilir.",
+  "note": "Portfolyomuz yayına hazırlanıyor. Projelerimiz kısa süre içinde, her biri kendi detay sayfasıyla burada yer alacak.",
+  "btn": "Portfolyoyu inceleyin",
+},
+"cats": [
+  ("luxury-villas", "Lüks Villalar"),
+  ("private-residences", "Özel Konutlar"),
+  ("hotels-hospitality", "Otel ve Konaklama"),
+  ("restaurants-cafes", "Restoran ve Kafeler"),
+  ("offices-commercial", "Ofis ve Ticari Mekânlar"),
+  ("beauty-wellness", "Güzellik ve Wellness"),
+],
+
+"services": {
+  "eyebrow": "Hizmetlerimiz",
+  "title": "İlk fikirden <em>son detaya kadar.</em>",
+  "text": "Altı disiplin, tek stüdyo. Böylece onayladığınız konsept, hayata geçen konsept olur.",
+  "link": "Tüm hizmetler ve paketler",
+  "items": [
+    ("interior-architecture", "Interior Architecture", "İç mimari tasarım, mekânsal planlama ve fonksiyonel alan organizasyonu.",
+      ["Mekân planlama ve bölgeleme", "Plan, kesit ve iç görünüşler", "Aydınlatma ve tavan konseptleri"]),
+    ("concept-design", "Concept Design", "Projeye özgü tasarım kimliği, konsept geliştirme, renk ve malzeme paleti oluşturma.",
+      ["Tasarım kurgusu ve moodboard", "Renk ve malzeme paletleri", "Konsept sunumları"]),
+    ("3d-visualization", "3D Visualization", "Yüksek kaliteli, fotogerçekçi mimari ve iç mekân görselleştirmeleri.",
+      ["Fotogerçekçi iç mekân görselleri", "Mimari 3D görselleştirme", "Malzeme ve ışık çalışmaları"]),
+    ("bespoke-furniture", "Bespoke Furniture Design", "Projeye özel mobilya tasarımı ve üretim koordinasyonu.",
+      ["Özel mobilya ve doğrama tasarımı", "Üretici için teknik çizimler", "Prototip ve üretim takibi"]),
+    ("material-selection", "Material & Finish Selection", "Doğal taş, ahşap, tekstil, aydınlatma ve dekoratif malzeme seçimi.",
+      ["Doğal taş ve ahşap seçimi", "Tekstil, aydınlatma ve dekoratif yüzeyler", "Numune panoları ve şartnameler"]),
+    ("design-coordination", "Design Coordination", "Tasarım geliştirme, proje detaylandırma ve ilgili ekiplerle koordinasyon.",
+      ["Tasarım geliştirme ve detaylandırma", "Danışman ve yüklenicilerle koordinasyon", "Uygulama sürecinde tasarım kontrolü"]),
+  ],
+},
+
+"packages": {
+  "eyebrow": "Tasarım Paketleri",
+  "title": "Üç farklı <em>tasarım kapsamı.</em>",
+  "text": "Her proje farklı olduğu için sabit fiyat yayımlamıyoruz. Hedefinize uyan kapsamı seçin, projenize özel teklifimizi hazırlayalım.",
+  "btn": "Proje bazlı teklif alın",
+  "note": "Sabit fiyat yoktur; her teklif projeye özel hazırlanır.",
+  "items": [
+    ("concept", "Concept Design", "Detaylı tasarımdan önce net bir yön için.",
+      ["Konsept geliştirme", "Mekânsal planlama", "Moodboard", "Renk ve malzeme paleti", "Konsept görselleştirmeleri"]),
+    ("premium", "Premium Design", "Uygulamaya hazır, eksiksiz iç mimari tasarım.",
+      ["Kapsamlı iç mimari tasarım", "Fotogerçekçi 3D görselleştirme", "Mobilya tasarımı", "Malzeme seçimi", "Tasarım detaylandırma"]),
+    ("ultra", "Ultra Luxury Design", "Ödünsüz, tamamen kişiye özel bir tasarım.",
+      ["Kişiselleştirilmiş kapsamlı tasarım", "Üst segment malzeme ve mobilya seçimi", "Özel üretim tasarımları", "İleri seviye görselleştirme", "Kapsamlı tasarım koordinasyonu"]),
+  ],
+  "tier": "Paket",
+},
+
+"why": {
+  "eyebrow": "Neden Architalia?",
+  "title": "Çalışmalarımızı <em>farklı kılan.</em>",
+  "items": [
+    ("International Design Vision", "İstanbul'da, Suudi Arabistan, Katar ve ötesindeki müşteriler için; her bölgenin kültürünü ve beklentilerini anlayarak tasarlıyoruz."),
+    ("Bespoke Design Solutions", "Hazır şablon yok. Her konsept, her mobilya ve her detay o projeye özel geliştirilir."),
+    ("Photorealistic Visualization", "Tek bir karar uygulanmadan önce, malzemesi ve ışığıyla bitmiş mekânı görürsünüz."),
+    ("Premium Material Selection", "Türkiye ve Avrupa'daki taş, ahşap, tekstil ve aydınlatma kaynaklarına doğrudan erişim."),
+    ("Professional Design Coordination", "Tasarımın amaçlandığı gibi uygulanması için danışmanlarınız ve yüklenicilerinizle birlikte çalışırız."),
+  ],
+},
+
+"process": {
+  "eyebrow": "Tasarım Sürecimiz",
+  "title": "Altı aşama, <em>tek bir net yol.</em>",
+  "text": "Yapılandırılmış bir süreç, ilk görüşmeden teslime kadar her kararı şeffaf tutar.",
+  "steps": [
+    ("Discovery", "Müşteri beklentilerinin ve proje gereksinimlerinin belirlenmesi."),
+    ("Concept", "Tasarım kimliğinin ve ana konseptin oluşturulması."),
+    ("Development", "Mekânsal planlama, malzeme ve tasarım detaylarının geliştirilmesi."),
+    ("Visualization", "Fotogerçekçi 3D proje görsellerinin hazırlanması."),
+    ("Review & Revisions", "Müşteri değerlendirmeleri ve gerekli revizyonlar."),
+    ("Coordination", "Tasarımın ilgili ekiplerle koordinasyonu ve proje teslimi."),
+  ],
+},
+
+"intl_home": {
+  "eyebrow": "Uluslararası Vizyon",
+  "title": "Sınırların <em>ötesinde tasarım.</em>",
+  "text": "İstanbul'daki stüdyomuzdan Suudi Arabistan ve Katar'daki geliştiriciler, yatırımcılar ve özel müşterilerle çalışıyoruz. Her pazarın yerel dinamiklerini anlıyor, bunu Avrupa çapındaki malzeme ve üretici ağımızla birleştiriyoruz.",
+  "btn": "Suudi Arabistan ve Katar",
+  "cities": [("Suudi Arabistan", "Riyad", "Başkent projeleri ve özel villalar"), ("Suudi Arabistan", "Diriyah", "Mirastan ilham alan lüks"), ("Suudi Arabistan", "Cidde", "Sahil konutları ve konaklama"), ("Katar", "Doha", "Rezidans, otel ve ticari mekânlar")],
+},
+
+"cta": {
+  "eyebrow": "Proje Görüşmesi",
+  "title": "Projenizi <em>konuşalım.</em>",
+  "text": "Planladığınız projeyi anlatın: bir villa, bir rezidans, bir otel ya da ticari bir mekân. Görüşme planlamak için size dönüş yapalım.",
+  "btn1": "Projenizi Konuşalım", "btn2": "WhatsApp'tan Yazın",
+},
+
+"about": {
+  "eyebrow": "Hakkımızda",
+  "title": "İstanbul'da şekillenen <em>mimari kimlik.</em>",
+  "sub": "Lüks yaşam, konaklama ve ticari iç mekânlarda uluslararası projelere odaklanan profesyonel bir tasarım stüdyosu.",
+  "p1": "Architalia, İstanbul merkezli bir iç mimarlık ve konsept tasarım stüdyosudur. Kendine özgü kimliği olan iç mekânlar tasarlıyoruz: sakin, özenle düşünülmüş ve kimseye benzemeyen mekânlar.",
+  "p2": "Çalışmalarımız, merkezinde Suudi Arabistan ve Katar'ın yer aldığı uluslararası projelere odaklanır. Profesyonellerle kurduğumuz yakın iş birlikleri ve Türkiye'den İtalya ve Almanya'ya uzanan malzeme ağımız sayesinde, proje nerede olursa olsun aynı standardı sunuyoruz.",
+  "areas_title_1": "Neler tasarlıyoruz",
+  "areas_1": [
+    ("İç mimari ve konsept tasarım", "Mekânsal planlamadan bütünlüklü bir tasarım kimliğine."),
+    ("Lüks yaşam alanları", "İçinde yaşayan insanlar etrafında kurgulanan villalar ve özel konutlar."),
+    ("Otel ve konaklama projeleri", "Atmosfer, akış ve malzemeyle şekillenen misafir deneyimleri."),
+    ("Ticari mekân tasarımları", "Marka kimliğini net yansıtan restoranlar, ofisler ve wellness mekânları."),
+  ],
+  "areas_title_2": "Nasıl çalışıyoruz",
+  "areas_2": [
+    ("Özgün tasarım anlayışı", "Her proje bir katalogdan değil, kendi hikâyesinden başlar."),
+    ("Uluslararası profesyonel iş birlikleri", "Sınırların ötesinde danışmanlar, üreticiler ve yüklenicilerle çalışırız."),
+    ("Türkiye ve Avrupa malzeme tedarik ağı", "Güvenilir kaynaklardan doğal taş, ahşap, tekstil ve aydınlatma."),
+    ("Suudi Arabistan ve Katar odağı", "Bölgenin kültürüne, iklimine ve beklentilerine hâkimiyet."),
+  ],
+  "philo_eyebrow": "Tasarım Felsefemiz",
+  "philo_title": "Her mekânın ardındaki <em>dört ilke.</em>",
+  "philo": [
+    ("Identity", "Kimlik", "Her proje; yerine, insanlarına ve amacına dayanan kendine özgü bir karakter kazanır."),
+    ("Functionality", "İşlevsellik", "Çalışan güzellik: günlük yaşamı kolaylaştıran ve zarifleştiren planlar."),
+    ("Materiality", "Malzeme", "Doğal taş, ahşap, tekstil ve ışık; nasıl eskidikleri ve nasıl hissettirdikleri için seçilir."),
+    ("Atmosphere", "Atmosfer", "Mekândan ayrıldıktan sonra da sizinle kalan sakinlik ve kalite hissi."),
+  ],
+},
+
+"services_page": {
+  "title": "Uçtan uca <em>iç mimarlık hizmetleri.</em>",
+  "sub": "Her disiplin tek başına ya da tasarım paketlerimizden biriyle birlikte alınabilir.",
+  "cta_service": "Bu hizmet hakkında bilgi alın",
+},
+
+"projects_page": {
+  "title": "Projeler ve <em>portfolyo.</em>",
+  "sub": "Lüks villalar, konutlar, oteller ve ticari mekânlar. Tamamlanan, devam eden ve konsept projeler her zaman ayrı etiketlenir.",
+  "filter_all": "Tüm projeler", "filter_cat": "Kategori", "filter_status": "Durum",
+  "empty_title": "Portfolyomuz hazırlanıyor.",
+  "empty_text": "Projelerimizi tüm detayları ve yüksek çözünürlüklü galerileriyle yayına hazırlıyoruz. Her projenin lokasyon, alan, kapsam, konsept, durum ve malzemeleri gösteren kendi sayfası olacak.",
+  "empty_btn": "Projenizi konuşalım",
+  "none_match": "Bu filtreye uyan proje henüz yok.",
+  "legend": "Portfolyomuzu nasıl okumalı",
+  "legend_text": "Konsept çalışmalar hiçbir zaman tamamlanmış proje olarak gösterilmez.",
+},
+"project": {
+  "location": "Lokasyon", "category": "Kategori", "area": "Alan", "status": "Durum",
+  "scope": "Proje kapsamı", "concept": "Tasarım konsepti", "materials": "Kullanılan malzemeler",
+  "gallery": "Galeri", "back": "Tüm projeler", "open": "Tam ekran aç",
+},
+
+"intl": {
+  "eyebrow": "Suudi Arabistan ve Katar",
+  "title_1": "Architalia —", "title_2": "Designing Across Borders",
+  "sub": "Suudi Arabistan ve Katar'daki villa, rezidans, otel ve ticari mekânlar için İstanbul'daki stüdyomuzdan lüks iç mimarlık.",
+  "loc_eyebrow": "Çalıştığımız şehirler", "loc_title": "Dört şehir, <em>tek standart.</em>",
+  "locs": [
+    ("riyadh", "Suudi Arabistan", "Riyad", "Başkentte özel villalar, rezidanslar ve kurumsal mekânlar için lüks iç mimarlık."),
+    ("diriyah", "Suudi Arabistan", "Diriyah", "Necd mirasına saygı duyan çağdaş iç mekânlar; konut ve konaklama projeleri."),
+    ("jeddah", "Suudi Arabistan", "Cidde", "Kızıldeniz kıyısında konut, konaklama ve restoran iç mekânları."),
+    ("doha", "Katar", "Doha", "Doha'da rezidans, otel ve ticari mekânlar için iç mimari tasarım."),
+  ],
+  "sec_eyebrow": "Neler tasarlıyoruz", "sec_title": "Suudi Arabistan ve Katar'da <em>iç mimarlık.</em>",
+  "sectors": [
+    ("Lüks Villalar", "Özel villalar için konseptten özel mobilyaya eksiksiz iç mimari."),
+    ("Rezidanslar", "Rafine bir kimliğe sahip daireler, penthouse'lar ve markalı rezidanslar."),
+    ("Otel ve Konaklama", "Lobi, suit, restoran ve wellness alanları için otel iç mimarisi."),
+    ("Ticari Mekânlar", "Markayı net ifade eden ofisler, mağazalar, restoranlar ve showroom'lar."),
+  ],
+  "sup_eyebrow": "Malzeme ve tedarik ağı",
+  "sup_title": "Her projenin arkasında <em>bir Avrupa ağı.</em>",
+  "sup_text": "Türkiye, İtalya, Almanya ve diğer Avrupa ülkelerindeki profesyonel tedarikçi ve üreticilerle çalışıyoruz. Böylece malzeme, mobilya ve yüzeyler kaynağında seçilir ve özenle tanımlanır.",
+  "countries": [
+    ("Türkiye", "Doğal taş, özel mobilya ve doğrama, tekstil"),
+    ("İtalya", "Mobilya, aydınlatma, doğal taş ve yüzey kaplamaları"),
+    ("Almanya", "Teknik donanım, aksesuar ve aydınlatma sistemleri"),
+    ("Diğer Avrupa ülkeleri", "Uzman üreticiler ve dekoratif malzemeler"),
+  ],
+  "col_eyebrow": "Proje bazlı iş birliği",
+  "col_title": "Birlikte <em>çalışalım.</em>",
+  "col_text": "Suudi Arabistan ve Katar'da proje geliştiren kurumlar için proje bazlı tasarım iş birliği sunuyoruz.",
+  "partners": [
+    ("Gayrimenkul geliştiricileri", "Konut ve karma kullanımlı projeler için tasarım kimliği ve iç mekânlar."),
+    ("Yatırımcılar", "Yatırım kararlarını destekleyen konsept ve görselleştirme."),
+    ("Otel grupları", "Marka standartlarıyla uyumlu konaklama iç mekânları."),
+    ("Mobilya üreticileri", "Koleksiyon ve özel ürün tasarımı iş birlikleri."),
+    ("İnşaat firmaları", "Proje ekibinin parçası olarak iç mimari tasarım ve koordinasyon."),
+  ],
+  "cta_title": "Suudi Arabistan ya da Katar'da mı inşa ediyorsunuz? <em>Birlikte çalışalım.</em>",
+  "cta_btn": "Partner With Architalia",
+},
+
+"contact": {
+  "eyebrow": "İletişim",
+  "title": "Projenizi <em>konuşalım.</em>",
+  "sub": "Detaylı bir proje talebi ya da kısa bir mesaj gönderin. Her talebe kişisel olarak dönüş yapıyoruz.",
+  "tab1": "Proje talebi", "tab2": "Hızlı iletişim",
+  "info": [("Stüdyo", "İstanbul, Türkiye"), ("Çalışma bölgeleri", "Suudi Arabistan · Katar · Türkiye")],
+  "wa_label": "WhatsApp",
+  "f": {
+    "name": "Ad soyad", "company": "Firma adı", "email": "E-posta", "phone": "Telefon / WhatsApp",
+    "location": "Ülke ve şehir", "category": "Proje kategorisi", "area": "Proje alanı (m²)",
+    "service": "Talep edilen hizmet", "budget": "Tahmini proje bütçesi", "message": "Proje açıklaması",
+    "file": "Proje dosyası", "file_hint": "Tek dosya — PDF, JPG, PNG, DWG veya ZIP, en fazla 8 MB.",
+    "quick_message": "Mesajınız", "choose": "Lütfen seçin",
+    "consent": "Architalia'nın bu bilgileri talebime yanıt vermek için kullanmasını kabul ediyorum.",
+    "submit": "Proje talebini gönder", "submit_quick": "Mesajı gönder",
+    "required": "Lütfen zorunlu alanları doldurun.", "size": "Dosya 8 MB'tan büyük. Lütfen daha küçük bir dosya gönderin ya da açıklamaya bir bağlantı ekleyin.",
+    "optional": "isteğe bağlı",
+  },
+  "cat_other": "Diğer",
+  "svc_extra": [("partnership", "Partnerlik / iş birliği"), ("other", "Diğer")],
+  "budgets": ["50.000 USD altı", "50.000 – 150.000 USD", "150.000 – 500.000 USD", "500.000 – 1.000.000 USD", "1.000.000 USD üzeri", "Görüşerek belirlemek istiyorum"],
+},
+
+"thanks": {
+  "title": "Teşekkürler. <em>Mesajınız bize ulaştı.</em>",
+  "text": "Detayları inceleyip kısa süre içinde size dönüş yapacağız. Acil durumlar için WhatsApp üzerinden de bize ulaşabilirsiniz.",
+  "btn": "Ana sayfaya dön",
+},
+"notfound": {"title": "Bu sayfa <em>bulunamadı.</em>", "text": "Sayfa taşınmış ya da adres hatalı olabilir.", "btn": "Ana sayfaya dön"},
+
+"footer": {
+  "tag": "İstanbul'dan lüks iç mimarlık ve konsept tasarım — Suudi Arabistan, Katar ve ötesi için.",
+  "h_nav": "Keşfedin", "h_services": "Hizmetler", "h_contact": "İletişim",
+  "rights": "Tüm hakları saklıdır.",
+},
+}

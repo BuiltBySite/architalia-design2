@@ -1,0 +1,289 @@
+# -*- coding: utf-8 -*-
+# ARCHITALIA — English content (default language)
+
+T = {
+"lang": "en", "dir": "ltr", "locale": "en_US", "name": "English",
+
+"nav": {
+  "home": "Home", "about": "About", "services": "Services", "projects": "Projects",
+  "intl": "Saudi Arabia & Qatar", "contact": "Contact",
+  "cta": "Project Consultation", "menu": "Menu", "close": "Close menu", "skip": "Skip to content",
+},
+"common": {
+  "brand": "Architalia Design",
+  "locs": "Istanbul · Riyadh · Doha",
+  "whatsapp_tip": "Message us on WhatsApp",
+  "whatsapp_label": "Contact Architalia on WhatsApp",
+  "read_more": "Learn more", "scroll": "Scroll",
+  "loading": "Architalia Design",
+  "status_done": "Completed", "status_progress": "In progress", "status_concept": "Concept",
+  "coming": "Portfolio in preparation",
+},
+
+"meta": {
+  "home": ("Luxury Interior Architecture Istanbul, Riyadh & Doha | Architalia",
+           "Istanbul-based luxury interior architecture and concept design studio for villas, residences, hotels and commercial spaces in Saudi Arabia and Qatar."),
+  "about": ("About Architalia | Luxury Interior Architecture Istanbul",
+           "Architalia is an Istanbul-based interior architecture and concept design studio for luxury homes, hotels and commercial projects in Saudi Arabia and Qatar."),
+  "services": ("Interior Design & Architectural 3D Visualization | Architalia",
+           "Interior architecture, concept design, architectural 3D visualization, bespoke furniture and material selection for luxury villa interior design and hotels."),
+  "projects": ("Luxury Villa Interior Design & Hotel Projects | Architalia",
+           "Architalia portfolio: luxury villas, private residences, hotels, restaurants, offices and wellness interiors, with completed, in-progress and concept work."),
+  "intl": ("Luxury Interior Design Riyadh, Jeddah & Doha | Architalia",
+           "Interior design in Saudi Arabia and Qatar: luxury villas, residences, hotel interior design and commercial spaces in Riyadh, Diriyah, Jeddah and Doha."),
+  "contact": ("Contact & Project Request | Architalia Design",
+           "Discuss your project with Architalia: luxury interior architecture, concept design and 3D visualization for Saudi Arabia, Qatar and Türkiye."),
+  "thanks": ("Thank You | Architalia Design", "Your message has reached Architalia Design."),
+  "404": ("Page Not Found | Architalia Design", "The page you are looking for could not be found."),
+},
+
+"hero": {
+  "title": "Luxury Interior Architecture <em>&amp; Concept Design</em>",
+  "sub": "Creating distinctive spaces through refined design, architectural identity and exceptional attention to detail.",
+  "btn1": "Explore Our Projects", "btn2": "Discuss Your Project",
+  "rail": "Atmosphere",
+  "caps": [
+    ("Identity", "Every space begins with a clear character of its own."),
+    ("Functionality", "Planning that makes daily life effortless."),
+    ("Materiality", "Natural stone, timber and light, chosen with intent."),
+    ("Atmosphere", "The quiet feeling a space leaves behind."),
+  ],
+},
+
+"intro": {
+  "eyebrow": "The Studio",
+  "title": "An Istanbul studio designing <em>for the world’s most demanding spaces.</em>",
+  "text": "Architalia is an interior architecture and concept design studio based in Istanbul. We shape luxury residences, hotels and commercial interiors with a clear identity — and deliver them for clients across Saudi Arabia, Qatar and beyond.",
+  "focus": [
+    "Interior architecture & concept design", "Luxury living spaces", "Hotels & hospitality",
+    "Commercial interiors", "An original design language", "International professional partnerships",
+    "Türkiye & Europe material network", "Focus on Saudi Arabia & Qatar",
+  ],
+  "link": "About the studio",
+},
+
+"selected": {
+  "eyebrow": "Selected Projects",
+  "title": "Six worlds of <em>interior design.</em>",
+  "text": "Our portfolio is organised by project type, with completed, in-progress and concept work always shown separately.",
+  "note": "Our portfolio is being prepared for publication. Projects will appear here shortly, each with its own detail page.",
+  "btn": "View the portfolio",
+},
+"cats": [
+  ("luxury-villas", "Luxury Villas"),
+  ("private-residences", "Private Residences"),
+  ("hotels-hospitality", "Hotels & Hospitality"),
+  ("restaurants-cafes", "Restaurants & Cafés"),
+  ("offices-commercial", "Offices & Commercial Spaces"),
+  ("beauty-wellness", "Beauty & Wellness"),
+],
+
+"services": {
+  "eyebrow": "Services",
+  "title": "From first idea <em>to the final detail.</em>",
+  "text": "Six disciplines, one studio — so the concept you approve is the concept that gets built.",
+  "link": "All services & packages",
+  "items": [
+    ("interior-architecture", "Interior Architecture", "Interior architectural design, spatial planning and functional organisation of space.",
+      ["Space planning and zoning", "Layouts, sections and interior elevations", "Lighting and ceiling concepts"]),
+    ("concept-design", "Concept Design", "A design identity unique to the project, concept development and colour & material palettes.",
+      ["Design narrative and moodboards", "Colour and material palettes", "Concept presentations"]),
+    ("3d-visualization", "3D Visualization", "High-quality, photorealistic architectural and interior visualisations.",
+      ["Photorealistic interior renders", "Architectural 3D visualization", "Material and lighting studies"]),
+    ("bespoke-furniture", "Bespoke Furniture Design", "Furniture designed for the project, with production coordination.",
+      ["Custom furniture and joinery design", "Technical drawings for makers", "Prototype and production follow-up"]),
+    ("material-selection", "Material & Finish Selection", "Selection of natural stone, timber, textiles, lighting and decorative materials.",
+      ["Natural stone and timber selection", "Textiles, lighting and decorative finishes", "Sample boards and specifications"]),
+    ("design-coordination", "Design Coordination", "Design development, project detailing and coordination with the teams involved.",
+      ["Design development and detailing", "Coordination with consultants and contractors", "Design review during implementation"]),
+  ],
+},
+
+"packages": {
+  "eyebrow": "Design Packages",
+  "title": "Three levels of <em>design commitment.</em>",
+  "text": "Every project is different, so we do not publish fixed prices. Choose the level that fits your ambition and we will prepare a proposal for your project.",
+  "btn": "Request a proposal",
+  "note": "No fixed prices — each proposal is prepared for the specific project.",
+  "items": [
+    ("concept", "Concept Design", "For a clear direction before detailed design.",
+      ["Concept development", "Spatial planning", "Moodboard", "Colour and material palette", "Concept visualisations"]),
+    ("premium", "Premium Design", "Complete interior design, ready for implementation.",
+      ["Comprehensive interior architecture", "Photorealistic 3D visualisation", "Furniture design", "Material selection", "Design detailing"]),
+    ("ultra", "Ultra Luxury Design", "A fully personal design, without compromise.",
+      ["Personalised, comprehensive design", "Top-segment material and furniture selection", "Bespoke, made-to-order designs", "Advanced visualisation", "Comprehensive design coordination"]),
+  ],
+  "tier": "Package",
+},
+
+"why": {
+  "eyebrow": "Why Architalia?",
+  "title": "What sets <em>our work apart.</em>",
+  "items": [
+    ("International Design Vision", "Designed in Istanbul for clients in Saudi Arabia, Qatar and beyond, with an understanding of each region’s culture and expectations."),
+    ("Bespoke Design Solutions", "No templates. Every concept, piece of furniture and detail is developed for the project in front of us."),
+    ("Photorealistic Visualization", "You see the finished space before a single decision is built, down to materials and light."),
+    ("Premium Material Selection", "Direct access to stone, timber, textile and lighting sources in Türkiye and across Europe."),
+    ("Professional Design Coordination", "We work alongside your consultants and contractors so the design is delivered as intended."),
+  ],
+},
+
+"process": {
+  "eyebrow": "Design Process",
+  "title": "Six steps, <em>one clear path.</em>",
+  "text": "A structured process keeps every decision transparent — from the first conversation to the final handover.",
+  "steps": [
+    ("Discovery", "Defining client expectations and project requirements."),
+    ("Concept", "Creating the design identity and the main concept."),
+    ("Development", "Developing spatial planning, materials and design details."),
+    ("Visualization", "Preparing photorealistic 3D visuals of the project."),
+    ("Review & Revisions", "Client review and the revisions it calls for."),
+    ("Coordination", "Coordinating the design with the teams involved and delivering the project."),
+  ],
+},
+
+"intl_home": {
+  "eyebrow": "International Vision",
+  "title": "Designing <em>across borders.</em>",
+  "text": "From our Istanbul studio we work with developers, investors and private clients in Saudi Arabia and Qatar — combining a local understanding of each market with a European network of materials and makers.",
+  "btn": "Saudi Arabia & Qatar",
+  "cities": [("Saudi Arabia", "Riyadh", "Capital projects and private villas"), ("Saudi Arabia", "Diriyah", "Heritage-inspired luxury"), ("Saudi Arabia", "Jeddah", "Coastal residences and hospitality"), ("Qatar", "Doha", "Residences, hotels and commercial spaces")],
+},
+
+"cta": {
+  "eyebrow": "Project Consultation",
+  "title": "Let’s talk about <em>your project.</em>",
+  "text": "Tell us what you are planning — a villa, a residence, a hotel or a commercial space. We will get back to you to arrange a consultation.",
+  "btn1": "Discuss Your Project", "btn2": "Message on WhatsApp",
+},
+
+"about": {
+  "eyebrow": "About Us",
+  "title": "Architectural identity, <em>crafted in Istanbul.</em>",
+  "sub": "Luxury interior architecture from Istanbul: a professional design studio focused on international projects in luxury living, hospitality and commercial interiors.",
+  "p1": "Architalia is an Istanbul-based interior architecture and concept design studio. We create interiors with a distinct identity — spaces that feel calm, considered and unmistakably their own.",
+  "p2": "Our work is focused on international projects, with Saudi Arabia and Qatar at its centre. Close partnerships with professionals and a material network reaching from Türkiye to Italy and Germany allow us to deliver the same standard wherever the project is.",
+  "areas_title_1": "What we design",
+  "areas_1": [
+    ("Interior architecture & concept design", "From spatial planning to a complete design identity."),
+    ("Luxury living spaces", "Villas and private residences designed around the people who live in them."),
+    ("Hotels & hospitality", "Guest experiences shaped through atmosphere, flow and material."),
+    ("Commercial interiors", "Restaurants, offices and wellness spaces with a clear brand presence."),
+  ],
+  "areas_title_2": "How we work",
+  "areas_2": [
+    ("An original design language", "Every project starts from its own story, not a catalogue."),
+    ("International professional partnerships", "We collaborate with consultants, makers and contractors across borders."),
+    ("Türkiye & Europe material network", "Natural stone, timber, textiles and lighting from trusted sources."),
+    ("Saudi Arabia & Qatar focus", "An understanding of the region’s culture, climate and expectations."),
+  ],
+  "philo_eyebrow": "Design Philosophy",
+  "philo_title": "Four principles <em>behind every space.</em>",
+  "philo": [
+    ("Identity", "", "Each project receives a character of its own, rooted in its place, its people and its purpose."),
+    ("Functionality", "", "Beauty that works: plans that make everyday life easier and more graceful."),
+    ("Materiality", "", "Natural stone, timber, textile and light, chosen for how they age and how they feel."),
+    ("Atmosphere", "", "The quiet sense of calm and quality that stays with you after you leave the room."),
+  ],
+},
+
+"services_page": {
+  "title": "Interior design services, <em>end to end.</em>",
+  "sub": "Each discipline can be commissioned on its own or combined in one of our design packages.",
+  "cta_service": "Ask about this service",
+},
+
+"projects_page": {
+  "title": "Projects &amp; <em>portfolio.</em>",
+  "sub": "Luxury villas, residences, hotels and commercial spaces. Completed, in-progress and concept projects are always labelled separately.",
+  "filter_all": "All projects", "filter_cat": "Category", "filter_status": "Status",
+  "empty_title": "Our portfolio is being prepared.",
+  "empty_text": "We are preparing our projects for publication with full details and high-resolution galleries. Each project will have its own page showing location, area, scope, concept, status and materials.",
+  "empty_btn": "Discuss your project",
+  "none_match": "No projects match this filter yet.",
+  "legend": "How to read our portfolio",
+  "legend_text": "Concept work is never presented as a completed project.",
+},
+"project": {
+  "location": "Location", "category": "Category", "area": "Area", "status": "Status",
+  "scope": "Project scope", "concept": "Design concept", "materials": "Materials used",
+  "gallery": "Gallery", "back": "All projects", "open": "Open full screen",
+},
+
+"intl": {
+  "eyebrow": "Saudi Arabia & Qatar",
+  "title_1": "Architalia —", "title_2": "Designing Across Borders",
+  "sub": "Luxury interior design for villas, residences, hotels and commercial spaces in Saudi Arabia and Qatar — from our studio in Istanbul.",
+  "loc_eyebrow": "Where we work", "loc_title": "Four cities, <em>one standard.</em>",
+  "locs": [
+    ("riyadh", "Saudi Arabia", "Riyadh", "Luxury interior design in Riyadh for private villas, residences and corporate spaces."),
+    ("diriyah", "Saudi Arabia", "Diriyah", "Contemporary interiors that respect Najdi heritage, for residential and hospitality projects."),
+    ("jeddah", "Saudi Arabia", "Jeddah", "Coastal residences, hospitality and dining interiors on the Red Sea."),
+    ("doha", "Qatar", "Doha", "Interior design in Doha for residences, hotels and commercial spaces."),
+  ],
+  "sec_eyebrow": "What we design", "sec_title": "Interior design in Saudi Arabia <em>and Qatar.</em>",
+  "sectors": [
+    ("Luxury Villas", "Luxury villa interior design, from the first concept to bespoke furniture."),
+    ("Residences", "Apartments, penthouses and branded residences with a refined identity."),
+    ("Hotels & Hospitality", "Hotel interior design in Saudi Arabia and Qatar, for lobbies, suites, restaurants and wellness areas."),
+    ("Commercial Spaces", "Offices, retail, restaurants and showrooms that express a brand with clarity."),
+  ],
+  "sup_eyebrow": "Material & supply network",
+  "sup_title": "A European network <em>behind every project.</em>",
+  "sup_text": "We work with professional suppliers and makers in Türkiye, Italy, Germany and across Europe — so materials, furniture and finishes are selected at the source and specified with care.",
+  "countries": [
+    ("Türkiye", "Natural stone, bespoke furniture and joinery, textiles"),
+    ("Italy", "Furniture, lighting, natural stone and surface finishes"),
+    ("Germany", "Technical fittings, hardware and lighting systems"),
+    ("Other European countries", "Specialist makers and decorative materials"),
+  ],
+  "col_eyebrow": "Project-based collaboration",
+  "col_title": "Partner <em>with us.</em>",
+  "col_text": "We offer project-based design collaboration for organisations building in Saudi Arabia and Qatar.",
+  "partners": [
+    ("Real estate developers", "Design identity and interiors for residential and mixed-use developments."),
+    ("Investors", "Concept and visualisation that support investment decisions."),
+    ("Hotel groups", "Hospitality interiors aligned with brand standards."),
+    ("Furniture manufacturers", "Collection and bespoke product design collaborations."),
+    ("Construction companies", "Interior design and coordination as part of the project team."),
+  ],
+  "cta_title": "Building in Saudi Arabia or Qatar? <em>Let’s work together.</em>",
+  "cta_btn": "Partner With Architalia",
+},
+
+"contact": {
+  "eyebrow": "Contact",
+  "title": "Discuss <em>your project.</em>",
+  "sub": "Send a detailed project request or a quick message. We reply to every enquiry personally.",
+  "tab1": "Project request", "tab2": "Quick contact",
+  "info": [("Studio", "Istanbul, Türkiye"), ("Working across", "Saudi Arabia · Qatar · Türkiye")],
+  "wa_label": "WhatsApp",
+  "f": {
+    "name": "Full name", "company": "Company", "email": "Email", "phone": "Phone / WhatsApp",
+    "location": "Country & city", "category": "Project category", "area": "Project area (m²)",
+    "service": "Requested service", "budget": "Estimated project budget", "message": "Project description",
+    "file": "Project file", "file_hint": "One file — PDF, JPG, PNG, DWG or ZIP, up to 8 MB.",
+    "quick_message": "Your message", "choose": "Please select",
+    "consent": "I agree that Architalia may use these details to respond to my enquiry.",
+    "submit": "Send project request", "submit_quick": "Send message",
+    "required": "Please complete the required fields.", "size": "The file is larger than 8 MB. Please send a smaller file or share a link in the description.",
+    "optional": "optional",
+  },
+  "cat_other": "Other",
+  "svc_extra": [("partnership", "Partnership / collaboration"), ("other", "Other")],
+  "budgets": ["Under USD 50,000", "USD 50,000 – 150,000", "USD 150,000 – 500,000", "USD 500,000 – 1,000,000", "Over USD 1,000,000", "Prefer to discuss"],
+},
+
+"thanks": {
+  "title": "Thank you. <em>Your message has arrived.</em>",
+  "text": "We will review the details and get back to you shortly. For anything urgent, you can also reach us on WhatsApp.",
+  "btn": "Back to home",
+},
+"notfound": {"title": "This page <em>could not be found.</em>", "text": "It may have moved, or the address may be incorrect.", "btn": "Back to home"},
+
+"footer": {
+  "tag": "Luxury interior architecture and concept design from Istanbul — for Saudi Arabia, Qatar and beyond.",
+  "h_nav": "Explore", "h_services": "Services", "h_contact": "Contact",
+  "rights": "All rights reserved.",
+},
+}

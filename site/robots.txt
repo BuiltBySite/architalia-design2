@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /thanks/
+Disallow: /tr/thanks/
+Disallow: /ar/thanks/
+
+Sitemap: https://architalia-design.netlify.app/sitemap.xml

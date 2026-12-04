@@ -1,0 +1,33 @@
+# Architalia Design — Netlify ayarları
+# Site önceden üretilmiş statik dosyalardır (site/ klasörü); derleme adımı yoktur.
+# İçerik değişince yerelde:  python3 _src/build.py
+
+[build]
+  publish = "site"
+  command = ""
+
+[[headers]]
+  for = "/assets/seq/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assets/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/assets/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, must-revalidate"
+
+[[headers]]
+  for = "/assets/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, must-revalidate"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
